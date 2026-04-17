@@ -1,0 +1,50 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "zl7M5Ct9f9x3AOgq09kyw"
+uri = "file://artifacts/roofing-hub/public/images/gallery/roof-1.png"
+type = "image"
+title = "IBR metal roof installation on modern house"
+
+[[generated]]
+id = "xR3prvCWF1iz7uq2-9vjo"
+uri = "file://artifacts/roofing-hub/public/images/gallery/roof-2.png"
+type = "image"
+title = "Commercial warehouse chromadeck roofing"
+
+[[generated]]
+id = "a0LvTrpP396CONSwKUian"
+uri = "file://artifacts/roofing-hub/public/images/gallery/roof-3.png"
+type = "image"
+title = "Residential q-tiles roof close-up"
+
+[[generated]]
+id = "CF8nBwisx82SiOsCbC_wv"
+uri = "file://artifacts/roofing-hub/public/images/gallery/roof-4.png"
+type = "image"
+title = "Suburban house with new corrugated roof"
+
+[[generated]]
+id = "HV8XDrZHh_Fx-F5NGV_C4"
+uri = "file://artifacts/roofing-hub/public/images/gallery/roof-5.png"
+type = "image"
+title = "Industrial factory with strong metal roof"
+
+[[generated]]
+id = "CCDZBIRaKoL87ziNDuH5k"
+uri = "file://artifacts/roofing-hub/public/images/gallery/roof-6.png"
+type = "image"
+title = "Farmhouse with rustic chromadeck roof"
+
+[[generated]]
+id = "0cw2I3pUC060gSpUgkDGs"
+uri = "file://artifacts/roofing-hub/public/images/hero-bg.png"
+type = "image"
+title = "Home page hero image roofing worker"
+
+[[generated]]
+id = "XHsoyKHU9dgtPhS_4l-Io"
+uri = "file://artifacts/roofing-hub/public/images/materials.png"
+type = "image"
+title = "Affordable durable roofing material stacks"

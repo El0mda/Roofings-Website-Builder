@@ -1,0 +1,105 @@
+Create a modern, conversion-focused website for a roofing materials company.
+
+Business Name: Roofing Hub Zimbabwe Pvt Ltd  
+Location: Graniteside, Harare, Zimbabwe  
+Phone: +263 717 171 044 / +263 788 905 660  
+
+Business Type:
+Roofing materials supplier and manufacturer
+
+---
+
+About the Business:
+Roofing Hub Zimbabwe is a trusted supplier of high-quality roofing materials including IBR sheets, corrugated sheets, Q-tiles, and Chromadeck roofing. The company focuses on affordability, durability, and providing multiple options for residential and commercial construction projects.
+
+---
+
+Key Selling Points:
+- Affordable pricing (starting from low cost per meter)
+- Durable, weather-resistant materials
+- Wide range of roofing styles and colors
+- Bulk orders and delivery available
+- Long-lasting quality (up to 20-year warranty on paint)
+
+---
+
+Target Audience:
+- Homeowners building or renovating
+- Contractors and builders
+- Construction companies in Zimbabwe
+
+---
+
+Website Requirements:
+
+Design:
+- Modern, clean, and bold
+- Strong industrial look (dark blue, orange, grey)
+- Mobile responsive
+- Focus on conversions (calls, WhatsApp, quotes)
+
+---
+
+Pages to Include:
+
+1. Home Page:
+- Hero section: "Strong Roofs Start Here"
+- Call-to-action buttons (Call Now / Get Quote / WhatsApp)
+- Highlight products (IBR, Q-Tiles, Corrugated)
+- Key benefits (Affordable, Durable, Trusted)
+
+2. About Page:
+- Company overview
+- Mission: Provide affordable, durable roofing solutions
+- Trust-building content
+
+3. Products Page:
+- Categories:
+  - IBR Roofing Sheets
+  - Corrugated Sheets
+  - Q-Tiles
+  - Chromadeck Roofing
+- Show sizes, colors, and sample pricing
+
+4. Pricing Section:
+- Simple pricing table (per meter)
+- Highlight affordability
+
+5. Projects / Gallery:
+- Photos of roofs installed
+- Before/after visuals
+
+6. Contact Page:
+- Phone numbers (click-to-call)
+- WhatsApp button
+- Location map (Harare)
+- Simple inquiry form
+
+---
+
+Extra Features:
+- WhatsApp floating button
+- "Get Quote" popup form
+- Testimonials section
+- SEO optimized (keywords: roofing Zimbabwe, IBR sheets Harare)
+
+---
+
+Tech Stack:
+- React + Tailwind CSS
+- Fast loading
+- SEO optimized
+- Clean component structure
+
+---
+
+Tone:
+- Strong
+- Reliable
+- Practical
+- Sales-focused
+
+---
+
+Goal:
+Convert visitors into leads (calls, WhatsApp messages, quote requests)

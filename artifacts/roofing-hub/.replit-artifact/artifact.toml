@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Roofing Hub Zimbabwe"
+version = "1.0.0"
+id = "artifacts/roofing-hub"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20928
+
+[services.development]
+run = "pnpm --filter @workspace/roofing-hub run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/roofing-hub", "run", "build" ]
+publicDir = "artifacts/roofing-hub/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20928"
+BASE_PATH = "/"

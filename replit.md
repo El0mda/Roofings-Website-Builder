@@ -16,6 +16,18 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### Roofing Hub Zimbabwe (artifacts/roofing-hub)
+- **Type**: React + Vite (frontend-only, no backend)
+- **Preview path**: `/`
+- **Description**: Conversion-focused website for Roofing Hub Zimbabwe Pvt Ltd
+- **Pages**: Home, About, Products, Pricing, Gallery, Contact
+- **Theme**: Dark navy + orange + grey industrial palette, Oswald/Inter fonts
+- **Features**: Floating WhatsApp button, Get Quote dialog, click-to-call, testimonials, inquiry form, Google Maps embed
+- **Phone**: +263 717 171 044 / +263 788 905 660
+- **Location**: Graniteside, Harare, Zimbabwe
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages
