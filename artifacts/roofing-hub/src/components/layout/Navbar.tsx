@@ -34,20 +34,20 @@ export default function Navbar() {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "bg-background/95 backdrop-blur-md shadow-md py-3" : "bg-primary text-primary-foreground py-5"
+        isScrolled ? "bg-white/95 backdrop-blur-md shadow-md py-3" : "bg-secondary py-5"
       }`}
     >
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2 z-50" data-testid="link-logo">
-            <div className={`p-2 rounded-md ${isScrolled ? "bg-primary text-primary-foreground" : "bg-white text-primary"}`}>
+            <div className="bg-primary text-white p-2 rounded-md">
               <Hammer className="h-6 w-6" />
             </div>
             <div>
-              <h1 className="font-heading font-bold text-xl md:text-2xl leading-none tracking-tight">
+              <h1 className={`font-heading font-bold text-xl md:text-2xl leading-none tracking-tight ${isScrolled ? "text-secondary" : "text-white"}`}>
                 ROOFING HUB
               </h1>
-              <p className={`text-[0.65rem] font-bold tracking-widest uppercase ${isScrolled ? "text-muted-foreground" : "text-primary-foreground/80"}`}>
+              <p className={`text-[0.65rem] font-bold tracking-widest uppercase ${isScrolled ? "text-foreground/50" : "text-white/60"}`}>
                 Zimbabwe
               </p>
             </div>
@@ -60,10 +60,10 @@ export default function Navbar() {
                 <li key={link.name}>
                   <Link
                     href={link.href}
-                    className={`text-sm font-semibold transition-colors hover:text-orange-500 ${
+                    className={`text-sm font-semibold transition-colors hover:text-primary ${
                       location === link.href
-                        ? isScrolled ? "text-primary" : "text-white"
-                        : isScrolled ? "text-foreground/80" : "text-primary-foreground/80"
+                        ? "text-primary"
+                        : isScrolled ? "text-foreground/80" : "text-white/80"
                     }`}
                     data-testid={`link-nav-${link.name.toLowerCase()}`}
                   >
@@ -73,7 +73,7 @@ export default function Navbar() {
               ))}
             </ul>
             
-            <div className="flex items-center gap-4 border-l border-border/30 pl-4">
+            <div className="flex items-center gap-4 border-l border-white/20 pl-4">
               <a 
                 href="tel:+263717171044" 
                 className={`flex items-center gap-2 text-sm font-bold ${isScrolled ? "text-primary" : "text-white"}`}
@@ -82,13 +82,13 @@ export default function Navbar() {
                 <Phone className="h-4 w-4" />
                 <span className="hidden lg:inline">+263 717 171 044</span>
               </a>
-              <QuoteDialog buttonText="Get Quote" buttonVariant={isScrolled ? "default" : "secondary"} />
+              <QuoteDialog buttonText="Get Quote" buttonVariant="default" />
             </div>
           </nav>
 
           {/* Mobile Menu Toggle */}
           <button
-            className={`md:hidden p-2 z-50 rounded-md ${isScrolled ? "text-foreground" : "text-white"}`}
+            className={`md:hidden p-2 z-50 rounded-md ${isScrolled ? "text-secondary" : "text-white"}`}
             onClick={() => setIsOpen(!isOpen)}
             data-testid="button-mobile-menu"
             aria-label="Toggle Menu"

@@ -13,14 +13,14 @@ const stagger = {
 };
 
 const galleryItems = [
-  { title: "IBR Roofing — Residential Home, Borrowdale", category: "IBR", src: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop&crop=center" },
-  { title: "Corrugated Steel — Warehouse Roofing, Msasa", category: "Corrugated", src: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&h=400&fit=crop" },
-  { title: "Q-Tiles — High-End Residential, Mt Pleasant", category: "Q-Tiles", src: "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?w=600&h=400&fit=crop" },
-  { title: "Chromadeck Red — Commercial Block, Graniteside", category: "Chromadeck", src: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&h=400&fit=crop" },
-  { title: "IBR Charcoal — New Build, Hatfield", category: "IBR", src: "https://images.unsplash.com/photo-1571939228382-b2f2b585ce15?w=600&h=400&fit=crop" },
-  { title: "Corrugated Green — Farm Building, Mazowe", category: "Corrugated", src: "https://images.unsplash.com/photo-1532323544230-7191fd51bc1b?w=600&h=400&fit=crop" },
-  { title: "Q-Tiles Terracotta — Cluster Home, Avondale", category: "Q-Tiles", src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop" },
-  { title: "IBR Blue — Industrial Unit, Workington", category: "IBR", src: "https://images.unsplash.com/photo-1467533003447-e295ff1b0435?w=600&h=400&fit=crop" },
+  { title: "IBR Roofing — Residential Home, Borrowdale", category: "IBR", src: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&h=400&fit=crop" },
+  { title: "Corrugated Steel — Warehouse Roofing, Msasa", category: "Corrugated", src: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&h=400&fit=crop" },
+  { title: "Q-Tiles — High-End Residential, Mt Pleasant", category: "Q-Tiles", src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop" },
+  { title: "Chromadeck Red — Commercial Block, Graniteside", category: "Chromadeck", src: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=400&fit=crop" },
+  { title: "IBR Charcoal — New Build, Hatfield", category: "IBR", src: "https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=600&h=400&fit=crop" },
+  { title: "Corrugated — Farm Building, Mazowe", category: "Corrugated", src: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop" },
+  { title: "Q-Tiles Terracotta — Cluster Home, Avondale", category: "Q-Tiles", src: "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?w=600&h=400&fit=crop" },
+  { title: "IBR — Industrial Unit, Workington", category: "IBR", src: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&h=400&fit=crop" },
   { title: "Chromadeck White — Estate Home, Borrowdale Brook", category: "Chromadeck", src: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=400&fit=crop" },
 ];
 

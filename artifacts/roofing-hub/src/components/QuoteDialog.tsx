@@ -29,7 +29,7 @@ interface QuoteDialogProps {
 
 export default function QuoteDialog({ 
   buttonText = "Get a Free Quote", 
-  buttonVariant = "primary", 
+  buttonVariant = "default", 
   buttonSize = "default",
   className = ""
 }: QuoteDialogProps) {

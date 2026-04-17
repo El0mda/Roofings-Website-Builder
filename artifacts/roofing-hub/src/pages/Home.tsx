@@ -32,10 +32,11 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
           <img 
             src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&h=900&fit=crop&q=80" 
-            alt="Roofing construction worker" 
-            className="w-full h-full object-cover opacity-30 mix-blend-overlay"
+            alt="Roofing construction" 
+            className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-secondary via-secondary/80 to-transparent"></div>
+          <div className="absolute inset-0 bg-secondary/80"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-secondary via-secondary/60 to-transparent"></div>
         </div>
         
         <div className="container mx-auto px-4 md:px-6 relative z-10 pt-20">
@@ -139,10 +140,10 @@ export default function Home() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { name: "IBR Sheets", img: "https://images.unsplash.com/photo-1471039581980-63bd2e8d4e3f?w=600&h=400&fit=crop", desc: "Industrial strength profile for low pitch roofs." },
-              { name: "Corrugated", img: "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=600&h=400&fit=crop", desc: "The classic, affordable S-rib profile." },
-              { name: "Q-Tiles", img: "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?w=600&h=400&fit=crop", desc: "Tile aesthetic with the strength of steel." },
-              { name: "Chromadeck", img: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop", desc: "Pre-painted, premium finish in varied colours." }
+              { name: "IBR Sheets", img: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&h=400&fit=crop", desc: "Industrial strength profile for low pitch roofs." },
+              { name: "Corrugated", img: "https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=600&h=400&fit=crop", desc: "The classic, affordable S-rib profile." },
+              { name: "Q-Tiles", img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop", desc: "Tile aesthetic with the strength of steel." },
+              { name: "Chromadeck", img: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=400&fit=crop", desc: "Pre-painted, premium finish in varied colours." }
             ].map((prod, i) => (
               <div key={i} className="group cursor-pointer">
                 <div className="relative h-64 rounded-lg overflow-hidden mb-4">
